@@ -9,6 +9,8 @@ M.Tech Data Engineering @ IIT Jodhpur · AI Engineering Intern @ Orcawise
 
 Building **OrcaWise**  a multi-domain AI chatbot for EU AI Act & ISO 42001 compliance, using FAISS vector stores, LangChain, and Claude/GPT APIs with streaming responses.
 
+Also building **FreshRAG** — a temporal-aware RAG system that ranks live web results by freshness, authority, and credibility alongside semantic relevance, with adaptive per-query weighting.
+
 ---
 
 ## 🛠️ Tech Stack
@@ -40,6 +42,12 @@ Building **OrcaWise**  a multi-domain AI chatbot for EU AI Act & ISO 42001 compl
 ---
 
 ## 🚀 Featured Projects
+
+### 🤖 RAG Systems
+| Repo | What it does |
+|---|---|
+| [FreshRAG](https://github.com/saiswaroopkakarla/FreshRAG) | Temporal-aware hybrid RAG — ranks live web results by semantic relevance, freshness, authority, and credibility with adaptive per-query weights. FastAPI + Streamlit, zero API keys required |
+| [Orcawise](https://github.com/saiswaroopkakarla) | Production RAG chatbot (EU AI Act, ISO 42001) — FAISS vector stores, LangChain, Claude/GPT APIs, Firebase auth, deployed to 29 enterprise users |
 
 ### 🎙️ Speech AI
 | Repo | What it does |
